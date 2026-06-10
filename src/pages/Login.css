@@ -1,0 +1,37 @@
+.login-container{
+  padding:20px;
+  min-height:100vh;
+  background:#f7f8f9;
+}
+
+.login-container h1{
+  font-size:28px;
+  line-height:34px;
+  width:200px;
+  margin-top:40px;
+}
+
+.login-container p{
+  color:#6b7280;
+  width: 230px;
+}
+
+.login-container input{
+  width:100%;
+  padding:14px;
+  margin-bottom:15px;
+  border:1px solid #d1d5db;
+  border-radius:6px;
+  box-sizing:border-box;
+}
+
+.login-container button{
+  width:100%;
+  padding:14px;
+  margin-top: 20px;
+  border:none;
+  border-radius:6px;
+  background:#6c25ff;
+  color:white;
+  font-weight: 600;
+}

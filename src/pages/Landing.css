@@ -1,0 +1,50 @@
+
+
+.container{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 30px;
+    box-sizing: border-box;
+    background: #f7f8f9;
+
+}
+
+.content{
+    width: 100%;
+}
+
+.container h1{
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.container p{
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.container button{
+  width: 300px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  display: block;
+}
+
+.create-btn{
+    width: 100vh;
+    height: 46px;
+  background: #6c25ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+.login-btn{
+  background: #cebafb;
+  color: black;
+}
